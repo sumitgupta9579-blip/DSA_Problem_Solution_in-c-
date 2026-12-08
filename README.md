@@ -226,12 +226,14 @@ solving dsa questions in c++ programing language
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0242-valid-anagram) |
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0022-generate-parentheses) |
 ## Binary Indexed Tree
 |  |
@@ -287,6 +289,7 @@ solving dsa questions in c++ programing language
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0682-baseball-game) |
