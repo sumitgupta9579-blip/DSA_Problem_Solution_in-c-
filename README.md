@@ -39,6 +39,7 @@ solving dsa questions in c++ programing language
 | [0852-peak-index-in-a-mountain-array](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0881-boats-to-save-people) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2596-check-knight-tour-configuration](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2596-check-knight-tour-configuration) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
@@ -297,6 +298,7 @@ solving dsa questions in c++ programing language
 | [0234-palindrome-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0682-baseball-game) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2487-remove-nodes-from-linked-list) |
 ## Heap (Priority Queue)
@@ -311,5 +313,6 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0503-next-greater-element-ii) |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2487-remove-nodes-from-linked-list) |
 <!---LeetCode Topics End-->
