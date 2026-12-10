@@ -20,6 +20,7 @@ solving dsa questions in c++ programing language
 | [0066-plus-one](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0078-subsets) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0118-pascals-triangle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -294,6 +295,7 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0503-next-greater-element-ii) |
@@ -312,7 +314,12 @@ solving dsa questions in c++ programing language
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0503-next-greater-element-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2487-remove-nodes-from-linked-list) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
