@@ -27,6 +27,7 @@ solving dsa questions in c++ programing language
 | [0189-rotate-array](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0213-house-robber-ii) |
+| [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0268-missing-number) |
 | [0322-coin-change](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0322-coin-change) |
@@ -307,6 +308,7 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0023-merge-k-sorted-lists) |
+| [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -322,4 +324,17 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
