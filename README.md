@@ -41,6 +41,7 @@ solving dsa questions in c++ programing language
 | [0852-peak-index-in-a-mountain-array](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0881-boats-to-save-people) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -85,6 +86,7 @@ solving dsa questions in c++ programing language
 | ------- |
 | [0054-spiral-matrix](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0682-baseball-game) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2596-check-knight-tour-configuration](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2596-check-knight-tour-configuration) |
 ## Hash Table
@@ -306,6 +308,7 @@ solving dsa questions in c++ programing language
 | [0234-palindrome-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0682-baseball-game) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2487-remove-nodes-from-linked-list) |
@@ -334,6 +337,7 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Sliding Window
 |  |
