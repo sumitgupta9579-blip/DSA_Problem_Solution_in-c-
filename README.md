@@ -40,6 +40,7 @@ solving dsa questions in c++ programing language
 | [0746-min-cost-climbing-stairs](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0881-boats-to-save-people) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -86,6 +87,7 @@ solving dsa questions in c++ programing language
 | ------- |
 | [0054-spiral-matrix](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0682-baseball-game) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2596-check-knight-tour-configuration](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2596-check-knight-tour-configuration) |
@@ -207,6 +209,7 @@ solving dsa questions in c++ programing language
 | [0242-valid-anagram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0268-missing-number) |
 | [0881-boats-to-save-people](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0881-boats-to-save-people) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -337,6 +340,7 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Sliding Window
