@@ -220,6 +220,7 @@ solving dsa questions in c++ programing language
 ## Greedy
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0881-boats-to-save-people) |
 ## Timsort
 |  |
@@ -244,6 +245,7 @@ solving dsa questions in c++ programing language
 | [0022-generate-parentheses](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0242-valid-anagram) |
+| [0649-dota2-senate](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0649-dota2-senate) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -340,6 +342,7 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
+| [0649-dota2-senate](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0649-dota2-senate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/1823-find-the-winner-of-the-circular-game) |
