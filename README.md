@@ -310,6 +310,7 @@ solving dsa questions in c++ programing language
 | [0084-largest-rectangle-in-histogram](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0682-baseball-game) |
@@ -341,6 +342,7 @@ solving dsa questions in c++ programing language
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0239-sliding-window-maximum) |
 | [0649-dota2-senate](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0649-dota2-senate) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -358,4 +360,5 @@ solving dsa questions in c++ programing language
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
