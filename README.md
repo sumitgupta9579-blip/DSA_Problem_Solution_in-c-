@@ -64,6 +64,7 @@ solving dsa questions in c++ programing language
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
 | [2596-check-knight-tour-configuration](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -313,6 +314,7 @@ solving dsa questions in c++ programing language
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0234-palindrome-linked-list) |
@@ -370,9 +372,11 @@ solving dsa questions in c++ programing language
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
 <!---LeetCode Topics End-->
