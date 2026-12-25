@@ -65,10 +65,12 @@ solving dsa questions in c++ programing language
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0226-invert-binary-tree) |
 | [2596-check-knight-tour-configuration](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0226-invert-binary-tree) |
 | [0279-perfect-squares](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0322-coin-change) |
 | [2596-check-knight-tour-configuration](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/2596-check-knight-tour-configuration) |
@@ -373,10 +375,12 @@ solving dsa questions in c++ programing language
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0226-invert-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/sumitgupta9579-blip/DSA_Problem_Solution_in-c-/tree/master/0226-invert-binary-tree) |
 <!---LeetCode Topics End-->
